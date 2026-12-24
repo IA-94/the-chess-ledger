@@ -1,0 +1,25 @@
+# Python virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Environment variables
+.env
+
+# Operational datasets
+/data/
+
+# Experimental datasets
+/notebooks/data/
+
+# Website publication datasets
+/website/data/
+
+# Local opening data
+/reference/*.csv
+/reference/*.tsv

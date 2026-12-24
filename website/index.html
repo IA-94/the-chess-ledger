@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>The Chess Ledger</title><link rel="stylesheet" href="styles.css"></head>
+<body><div class="paper">
+<header>
+<svg class="crest" viewBox="0 0 80 80" aria-hidden="true">
+<defs><pattern id="hatch" patternUnits="userSpaceOnUse" width="4" height="4"><path d="M0 4L4 0" stroke="currentColor" stroke-width="1.2"/></pattern></defs>
+<g fill="currentColor"><path d="M15 71h53v5H15zm4-7h45l3 5H16zm2-2c1-15 20-20 16-33l-7 10-10 3-4 7-9-7 5-12 12-15-1-12 9 7 9-8-1 10C62 14 69 34 62 62Z"/>
+<path d="M45 12Q71 14 69 60L66 60Q70 26 45 12" /></g>
+<path d="M41 16Q61 31 31 57H57Q64 25 41 16" fill="var(--paper)"/><path d="M41 16Q61 31 31 57H57Q64 25 41 16" fill="url(#hatch)"/>
+<path stroke="var(--paper)" stroke-width="2" fill="none" d="M22 25l6-3-2 4M11 40l3-4m2 8 4-5 9-3 7-11M27 12l-1-4m7 6 5-6"/></svg>
+<div><h1>The Chess Ledger</h1><div class="caption">Lichess · Player statistics</div></div>
+<div class="who"><label for="player" id="source">Player</label><select id="player" aria-label="Player"></select></div>
+</header>
+<div id="message" role="status">Loading player index…</div>
+<form id="filters" hidden>
+<div class="toolbar"><label>Category<select id="perf"></select></label><label>Color<select id="color"></select></label><label>Games<select id="rated"></select></label><button type="button" id="more" aria-expanded="false" aria-controls="extra"><svg width="17" height="16" viewBox="0 0 18 16" stroke="currentColor" fill="none"><path d="M0 4H5M9 4H18M0 12H10M14 12H18"/><circle cx="7" cy="4" r="2"/><circle cx="12" cy="12" r="2"/></svg> Filters</button><button type="reset">Reset</button></div>
+<div id="periods" role="group" aria-label="Date shortcuts">
+  <button type="button" data-months="1">Last month</button>
+  <button type="button" data-months="3">Last three months</button>
+  <button type="button" data-months="12">Last year</button>
+  <button type="button" data-months="0">All data</button>
+  <small id="anchor"></small>
+</div>
+<div id="extra" hidden><label>From · UTC<input id="start" type="date"></label><label>Through · UTC<input id="end" type="date"></label><label>Time control<select id="clock"></select></label><label>Opening family<select id="family"></select></label></div>
+<div id="chips"></div></form>
+<main id="report"></main>
+<footer>THE CHESS LEDGER <span>◆</span> LICHESS GAME ARCHIVE</footer></div>
+<script src="app.js"></script></body></html>
